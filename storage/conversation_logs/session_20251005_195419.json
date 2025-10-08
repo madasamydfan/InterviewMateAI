@@ -1,0 +1,14 @@
+[
+    {
+        "timestamp": "20251005_195419",
+        "question": "---",
+        "answer": "ERROR",
+        "feedback": {
+            "relevance_score": 0.17,
+            "clarity_score": 5.0,
+            "confidence_score": 2.5,
+            "followup_needed": true,
+            "comments": "Needs improvement \u2014 elaborate more."
+        }
+    }
+]
